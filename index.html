@@ -122,7 +122,10 @@
       letter-spacing: .02em;
     }
 
-    .link-copy { display: grid; gap: 5px; }
+    .link-copy {
+      display: grid;
+      gap: 5px;
+    }
 
     .account {
       color: rgba(32, 35, 31, .58);
@@ -131,8 +134,13 @@
     }
 
     @keyframes drift {
-      from { transform: translate3d(0, 0, 0) scale(1); }
-      to { transform: translate3d(44vw, 55vh, 0) scale(1.16); }
+      from {
+        transform: translate3d(0, 0, 0) scale(1);
+      }
+
+      to {
+        transform: translate3d(44vw, 55vh, 0) scale(1.16);
+      }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -150,21 +158,22 @@
 
 <body>
   <nav aria-label="リンク">
-    <a href="https://example.com" target="_blank" rel="noopener noreferrer">
+    <a href="https://88ex.mov" target="_blank" rel="noopener noreferrer">
       <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
           stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
           <circle cx="12" cy="12" r="9.25" />
           <path
             d="M2.9 9h18.2M2.9 15h18.2M12 2.75c2.4 2.5 3.6 5.58 3.6 9.25S14.4 18.75 12 21.25C9.6 18.75 8.4 15.67 8.4 12S9.6 5.25 12 2.75Z" />
         </svg></span>
-      <span class="label">Webサイト</span>
+      <span class="label">DOWNLOAD</span>
     </a>
-    <a href="https://x.com/your_account" target="_blank" rel="noopener noreferrer">
+    <a href="https://x.com/numbxxxs
+" target="_blank" rel="noopener noreferrer">
       <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor">
           <path
             d="M18.9 2H22l-6.78 7.75L23.2 22h-6.25l-4.9-7.44L5.54 22H2.4l7.25-8.29L1.8 2h6.4l4.43 6.77L18.9 2Zm-1.1 18h1.73L7.27 3.89H5.41L17.8 20Z" />
         </svg></span>
-      <span class="link-copy"><span class="label">X</span><span class="account">@your_account</span></span>
+      <span class="link-copy"><span class="label">X</span><span class="account">@numbxxxs</span></span>
     </a>
   </nav>
 </body>
